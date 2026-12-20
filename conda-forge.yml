@@ -8,6 +8,6 @@ bot:
   automerge: true
   check_solvable: true
   run_deps_from_wheel: true
-  inspection: update-all
+  inspection: update
 conda_install_tool: pixi
 conda_build_tool: rattler-build
